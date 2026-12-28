@@ -1,8 +1,11 @@
 {
   "name": "helloworld",
+  "description": "Example and initial package for UPM"
   "version": "0.0.1",
   "branch": "stable",
-  "author": "KaG9S",
+  "author": "OpenspaceOS",
+  "arch": "x86_64",
+  "url": "https://github.com/OpenspaceOS/helloworld",
   "license": "GPLv3",
   "map": {
     "root": "./ROOT.tar.zstd"
@@ -12,5 +15,14 @@
     "preremove": "./PREREMOVE.sh",
     "postremove": "./POSTREMOVE.sh",
     "reinstall": "./REINSTALL.sh"
-  }
+  },
+  "dependencies": [
+    "gcc>=16.0", "glibc==2.44", "upm<2.0"
+  ],
+  "optional_deps": [
+    "sh", "bash"
+  ],
+  "conflicts": [
+    "othertest"
+  ]
 }
