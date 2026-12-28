@@ -1,0 +1,9 @@
+# Root files (binaries and complied programs)
+root/
+
+# Published and distributed files
+upf/
+*.upf
+
+# Temporary files
+tmp/

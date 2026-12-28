@@ -1,0 +1,16 @@
+{
+  "name": "helloworld",
+  "version": "0.0.1",
+  "branch": "stable",
+  "author": "KaG9S",
+  "license": "GPLv3",
+  "map": {
+    "root": "./ROOT.tar.zstd"
+    "builder": "./BUILD.sh"
+    "preinstall": "./PREINSTALL.sh",
+    "postinstall": "./POSTINSTALL.sh",
+    "preremove": "./PREREMOVE.sh",
+    "postremove": "./POSTREMOVE.sh",
+    "reinstall": "./REINSTALL.sh"
+  }
+}
