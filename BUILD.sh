@@ -12,6 +12,7 @@ found=$( find / \( -name 'libc.so.6' -o -name 'libc-*.so' \) -quit 2> /dev/null 
 [ -n "$found" ] || { echo "LIBC NOT FOUND!!!" && exit 1 }
 
 # Prepare root
+mkdir -p root/
 cd root/
 mkdir -p usr/{bin,share/helloworld}
 ln -s usr/bin/ bin
@@ -27,3 +28,7 @@ cp README.md root/usr/share/helloworld
 mkdir -p upf/
 tar --zstd -cf upf/ROOT.tar.zstd root/
 rm -rf root/
+
+# Create final package file
+tar -cf helloworld.tar upf/
+mv helloworld.tar helloworld-0.0.1-x86_64.upf
