@@ -1,6 +1,6 @@
 {
   "name": "helloworld",
-  "description": "Example and initial package for UPM"
+  "description": "Example and initial package for UPM",
   "version": "0.0.1",
   "branch": "stable",
   "author": "OpenspaceOS",
