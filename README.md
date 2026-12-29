@@ -1,7 +1,7 @@
 # UPM - helloworld
 
 Example and initial package for building to UPM.
-Clone it, then create your project here, run `$ upm-build release`
+To work with that, you will need [`upm-build`](https://github.com/OpenspaceOS/upm-build) package.
 
 # Short tutorial
 
@@ -13,12 +13,13 @@ There is some very important files:
 - [`BUILD.sh`](./BUILD.sh) - creates and builds the root files, then puts that in `ROOT.tar.zstd`
 
 > \![NOTE]
-> * - Don't rename this ever
+> * - Don't rename this file, that will break your package
 
 # First steps
 
-1. Clone repo - `$ git clone https://github.com/OpenspaceOS/helloworld.git my-project`
-2. Edit main scripts - they're listed in [short tutorial](#short-tutorial)
-3. Put your program here - src files or libraries
-4. Run build - `$ ./BUILD.sh`
-5. Create .upf file - put main scripts, `METADATA.json` and `ROOT.tar.zstd` in `upf/` directory, then let `$ upm-build` create a `.upf` file that you can distribute
+1. Clone repo - install and run `$ upm-build init` or `$ git clone https://github.com/OpenspaceOS/helloworld.git my-project`;
+2. Edit main scripts - they're listed in [short tutorial](#short-tutorial);
+3. Put your program here - src files or libraries;
+4. Run build - `$ ./BUILD.sh`;
+5. Create .upf file - put main scripts, `METADATA.json` and `ROOT.tar.zstd` in `upf/` directory, then, run `$ upm-build sha sign tar`;
+6. Distribute - publish your new `.upf` file anywhere: official repositories or your site.
