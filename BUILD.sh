@@ -8,7 +8,7 @@ set -euo pipefail
 
 # Check if all prorgams are here
 which rm touch mkdir rm find ln git gcc g++ ld lld make sudo curl > /dev/null
-found=$( find / \( -name 'libc.so.6' -o -name 'libc-*.so' \) -quit 2> /dev/null )
+found=$( find / \( -name 'libc.so.6' -o -name 'libc-*.so' \) -print -quit 2> /dev/null )
 [ -n "$found" ] || { echo "LIBC NOT FOUND!!!" && exit 1 }
 
 # Prepare root
