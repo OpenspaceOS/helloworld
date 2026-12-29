@@ -8,8 +8,8 @@
   "url": "https://github.com/OpenspaceOS/helloworld",
   "license": "GPLv3",
   "map": {
-    "root": "./ROOT.tar.zstd"
-    "builder": "./BUILD.sh"
+    "root": "./ROOT.tar.zstd",
+    "builder": "./BUILD.sh",
     "preinstall": "./PREINSTALL.sh",
     "postinstall": "./POSTINSTALL.sh",
     "preremove": "./PREREMOVE.sh",
