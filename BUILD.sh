@@ -8,8 +8,7 @@ set -euo pipefail
 
 # Check if all prorgams are here
 which rm touch mkdir rm find ln git gcc g++ ld lld make sudo curl > /dev/null
-found=$( find / \( -name 'libc.so.6' -o -name 'libc-*.so' \) -print -quit 2> /dev/null )
-[ -n "$found" ] || { echo "LIBC NOT FOUND!!!" && exit 1 }
+ldd --version > /dev/null
 
 # Prepare root
 mkdir -p root/
@@ -27,7 +26,6 @@ cp README.md root/usr/share/helloworld
 # Compress root
 mkdir -p upf/
 tar --zstd -cf upf/ROOT.tar.zstd root/
-rm -rf root/
 
 # Create final package file
 tar -cf helloworld.tar upf/
